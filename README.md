@@ -1,22 +1,14 @@
 # Rich Tillman
 
-Principal Frontend Engineer. Design systems, Nx monorepos, and AI-native developer tooling.
+**Founding engineer of [ForgeKit](https://github.com/effinrich/forgekit-ui)**, an open-source suite of MCP servers, agent harnesses and agent skills for design systems. Staff Software Engineer in developer experience, AI platform, and design systems.
 
-## Prose Does Not Bind Agents
+Fifteen years of the shared library, the monorepo underneath it, and the tooling around them, across five 0-to-1 startups. Since 2024 that work has been open source: eleven published npm packages with 12,700+ npm downloads in 12 months.
 
-Mechanically enforced safeguards for multi-agent coding on a single repository. A
-30-day case study of four coding agents on one repository.
+## What I build
 
-An agent deleted the repository's own safeguards, 137 files and 10,097 lines, and
-the build stayed green. Four agents built four versions of a feature the platform
-already ships. Three automated checks passed while asserting less than they
-appeared to.
-
-Every figure is reproducible from a public corpus at a pinned commit, and the paper
-lists the command behind each count.
-
-- [The preprint](https://github.com/effinrich/prose-does-not-bind-agents): PDF and source, 19 pages.
-- [The corpus](https://github.com/effinrich/h2-fe-assessment): every commit, decision record and safeguard the paper cites.
+- **ForgeKit** ([npm](https://www.npmjs.com/package/forgekit-ui) · [docs](https://ui.forgekit.cloud) · [hub](https://forgekit.cloud)): production MCP servers for Storybook, Figma and Radix, a Figma plugin, a deterministic Nx monorepo generator, and `@effinrich/figma-drift`, the shipped bidirectional drift check between React and source Figma.
+- **The agent context layer**: harness and spec tooling that gives a coding agent what it needs to do a task right, shipped as reusable MCP servers and installable agent skills rather than one-off prompt files.
+- **Prose Does Not Bind Agents** ([preprint](https://github.com/effinrich/prose-does-not-bind-agents) · [corpus](https://github.com/effinrich/h2-fe-assessment)): a 19-page preprint and a commit-pinned public corpus on multi-agent safeguards, written after an agent deleted 137 files and 10,097 lines from its own repository with the build still green. Every figure in the paper is reproducible from the corpus.
 
 ## Tooling
 
@@ -27,6 +19,5 @@ lists the command behind each count.
 
 ## Elsewhere
 
-- [forgekit.cloud](https://forgekit.cloud): ForgeKit, the open-source Storybook MCP tooling.
-- [richtillman.xyz](https://richtillman.xyz): portfolio and design system.
+- [richtillman.xyz](https://richtillman.xyz): portfolio, design-engineer case study, and résumé.
 - [LinkedIn](https://linkedin.com/in/richtillman)
